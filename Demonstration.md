@@ -26,7 +26,7 @@ When you do some changes, prompt show you actual status of your git repository
 
 ### Local repository vs remote
 When you do some changes and commit them, your state is 1 commit ahead of remote. 
-This is very useful to know how many commits you have unpushed.
+It is very useful to know how many commits you have unpushed.
 
 ![git 1 commit ahead master](http://www.vojcik.net/images/bash-git/git-1-ahead.png)
 
