@@ -38,7 +38,7 @@ Small arrow show you commits flow and it's followed by number of commits
 
 `->   you are ahead of remote`
 
-`<-` you are behind of remote`
+`<-   you are behind of remote`
 
 ### Stashing 
 Prompt support also stash signalization
