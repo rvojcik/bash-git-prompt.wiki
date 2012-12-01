@@ -44,3 +44,6 @@ Small arrow show you commits flow and it's followed by number of commits
 Prompt support also stash signalization
 
 ![git stash](http://www.vojcik.net/images/bash-git/git-1-stash.png)
+
+
+
