@@ -45,5 +45,8 @@ Prompt support also stash signalization
 
 ![git stash](http://www.vojcik.net/images/bash-git/git-1-stash.png)
 
+### Submodules
+Simple submodule signalization. When entering some directory and ./.gitmodules file is present, prompt show you how many submodules are initialized.
 
+![git submodule](http://www.vojcik.net/images/bash-git/git-1-stash.png)
 
