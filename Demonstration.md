@@ -50,3 +50,8 @@ Simple submodule signalization. When entering some directory and ./.gitmodules f
 
 ![git submodule](http://www.vojcik.net/images/bash-git/git-submodule.png)
 
+### Git Log
+You should find many aliases configured in ~/.bash_aliases. Here you can see output of '''log''' and '''logd'''
+
+![git log](http://www.vojcik.net/images/bash-git/git-log.png)
+![git log2](http://www.vojcik.net/images/bash-git/git-logd.png)
